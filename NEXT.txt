@@ -59,6 +59,17 @@ Video 27
             npm run dev
       -Para arrancar el proyecto en produccion:
             npm start
+Video 28
+      -Para guardar un commit en git
+            git add .
+            git commit -m "Explicacion del commit"
+      -Para subir el proyecto a gitHub
+            -Tener una cuenta en gitHub
+            - Crear un repositorio en gitHub
+            - Darle un nombre '01-first-steps'
+            - git init 
+            - 
+
 
 
 
