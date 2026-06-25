@@ -1,0 +1,65 @@
+DOCUMENTACION DEL CURSO DE NEXTjs ***01-first-steps***
+
+**INSTALACION
+Video 11
+      -Crear una carpeta con el nombre del curso "NextJs"
+      -Abrirla en una terminal
+      -npx create-next-app@latest
+      -Introducir el nombre de la carpeta del proyecto "first-steps"
+      -Yes, use recommended defaults
+      -Cambiar el nombre a la carpeta por "01-first-steps"
+      -Abrir la carpeta en VSCODE
+      -npm run dev (para ejecutar el proyecto en desarrollo)
+      -Asegurarse que NextJs se ejecute con Turbopack
+      -Para abrir la pagina del proyecto ir a http://localhost:3000
+
+**EXPLICACION DE ARCHIVOS Y CARPETAS
+Video 12
+      -Abrir el archivo app/page.tsx y vaciar el functional component y poner un <div>Hola mundo</div>  en su lugar
+Video 13
+      -Todos los archivos que se encuentran en la raiz son de configuracion
+      -Las carpetas:
+            - public 
+                  Es la carpeta donde iran los recursos estaticos que no dependan de NextJs. Por ejemplo imagenes, fuentes etc...
+            - node_modules
+                  Carpeta donde van los modulos de Node. No tocar
+            - app   
+                  O app directory o app Router, donde pasaremos mas tiempo
+                  Cada archivo en esta carpeta, su nombre indicará su funcionalidad
+                  Por defecto aparece un archivo 'page.tsx' es nuestra pagina principal y nuestro root.
+                  layout.tsx es un functional component que envolverá toda nuestra aplicación, también conocido como root layout1
+                  global.css es el archivo de configuracion global de estilos.
+                  Todas las imagenes colocadas en esta carpeta seran optimizadas por NEXTjs
+            - next
+                  No tocar, se crea para desarrollo y distinta para produccion
+
+**RUTAS     
+Video 14
+      -Todos los functional components de la carpeta 'app' son server components que son generados en el servidor
+      - Si queremos que un functional componet se ejecute en el navegador hay que especificarlo
+      - Para crear una ruta en NextJs basta con crear un archivo llamado 'page.tsx' dentro de una carpeta cualquiera
+      - Se pueden agrupar varias carpetas para por ejemplo aplicarles un unico layout
+      - Si no queremos que el nombre de dicha carpeta aparezca en el path, ponemos el nombre de dicha carpeta entre parentesis
+      - Si queremos que exista algun componente que este en toda la aplicacion tendremos que crear una carpeta en la raiz del proyecto
+
+**METADATOS
+Video 15
+      - Los  metadatos del root de la aplicacion viene determinado en el archivo 'layout.tsx' en la funcion 'metadata'
+      - Para personalizar los metadatos de una pagina basta con teclear 'mr' como atajo para definir los nuevos metadatos
+      
+
+**LAYOUTS Y LAYOUTS ANIDADOS
+Video 16
+      - El archivo 'layout.tsx' es donde se define las caracteristicas del layout general de la aplicacion
+      - Se pueden crear todos los layouts anidados que se quieran, y estos afectaran a todas las carpetas y archivos que dependan de el
+
+**DEPLOYMENT DEL PROYECTO 
+Video 27
+      - Para generar el build de produccion:
+            npm run dev
+      -Para arrancar el proyecto en produccion:
+            npm start
+
+
+
+
