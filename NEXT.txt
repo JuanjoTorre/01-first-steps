@@ -61,14 +61,29 @@ Video 27
             npm start
 Video 28
       -Para guardar un commit en git
-            git add .
-            git commit -m "Explicacion del commit"
+            - git init
+            - git add .
+            - git commit -m "Explicacion del commit"
       -Para subir el proyecto a gitHub
             -Tener una cuenta en gitHub
             - Crear un repositorio en gitHub
             - Darle un nombre '01-first-steps'
             - git init 
-            - 
+            - git add .
+            - git commit -m "Explicacion del commit"
+            - git remote add origin https://github.com/JuanjoTorre/01-first-steps.git
+            - git branch -M main
+            - git push -u origin main
+            Estos comandos son para inicializar el repositorio
+            Para guardar los cambios cambiar los tres ultimos comandos por
+            - git push
+Video 29
+      - Despliegue a Vercel (Está explicado en el video)
+
+Video 30-31
+      - Crear una imagen de docker
+      - Muy complejo (pero implica el comando)
+       docker build -t nextjs-first-steps .
 
 
 
